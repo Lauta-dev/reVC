@@ -1,11 +1,10 @@
 name: reVC linux cmake amd64
 
-# Release-only build tailored to the maintainer's desktop:
+# Release-only build tailored to the owner's desktop:
 #   Arch Linux x86_64, Intel Celeron N2807 (Silvermont/Bay Trail, SSE4.2, no AVX),
-#   Intel HD Graphics (OpenGL 4.2 via Mesa), Wayland session.
+#   Intel HD Graphics (Bay Trail, OpenGL 4.2 via Mesa), Wayland session.
 # Built inside an Arch container so the binary links against the same distro
-# libraries it will run with; GL3 + GLFW is used because the Bay Trail GPU has
-# no usable Vulkan support.
+# libraries it will run with; GL3 + GLFW is the best-tested path on this GPU.
 on:
   pull_request:
   push:
